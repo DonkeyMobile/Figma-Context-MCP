@@ -31,7 +31,11 @@ const argv = cli({
     },
     json: {
       type: Boolean,
-      description: "Output data from tools in JSON format instead of YAML",
+      description: "Output data from tools in JSON format. Back-compat alias for --format=json.",
+    },
+    format: {
+      type: String,
+      description: "Output format for design data: tree (default, compact), yaml, or json.",
     },
     skipImageDownloads: {
       type: Boolean,
